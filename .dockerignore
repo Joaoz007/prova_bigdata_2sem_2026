@@ -1,0 +1,10 @@
+﻿.git
+.venv
+.venv-linux
+__pycache__
+.pytest_cache
+*.pyc
+*.pyo
+*.egg-info
+aws-lab/data
+aws-lab/.terraform

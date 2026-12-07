@@ -1,0 +1,23 @@
+{
+    "JobRun": {
+        "Id": "jr_b76341f61b00909f5092aa236ca141258d575be18e65b41a53523960bbbecb44",
+        "Attempt": 0,
+        "JobName": "mercadofacil-etl",
+        "JobMode": "SCRIPT",
+        "JobRunQueuingEnabled": false,
+        "StartedOn": "2026-12-07T13:17:28.613000-03:00",
+        "LastModifiedOn": "2026-12-07T13:19:29.812000-03:00",
+        "CompletedOn": "2026-12-07T13:19:29.812000-03:00",
+        "JobRunState": "SUCCEEDED",
+        "PredecessorRuns": [],
+        "AllocatedCapacity": 2,
+        "ExecutionTime": 113,
+        "Timeout": 60,
+        "MaxCapacity": 2.0,
+        "WorkerType": "G.1X",
+        "NumberOfWorkers": 2,
+        "LogGroupName": "/aws-glue/jobs",
+        "GlueVersion": "4.0",
+        "DPUSeconds": 226.0
+    }
+}

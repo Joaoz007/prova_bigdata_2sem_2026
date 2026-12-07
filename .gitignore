@@ -4,6 +4,7 @@ __pycache__/
 .pytest_cache/
 venv/
 .venv/
+.venv-linux/
 *.egg-info/
 
 # Spark
@@ -30,3 +31,9 @@ credentials
 *.key
 
 .DS_Store
+
+# Resultados gerados localmente
+/saida/
+
+# Permitir versionamento dos lockfiles Terraform
+!**/.terraform.lock.hcl

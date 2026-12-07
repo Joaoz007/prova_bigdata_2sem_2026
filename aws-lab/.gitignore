@@ -29,3 +29,9 @@ __pycache__/
 *.py[cod]
 venv/
 .venv/
+
+# --- Saidas locais do ETL ---
+saida-local/
+saida*/
+# Versionar o lockfile do Terraform
+!.terraform.lock.hcl

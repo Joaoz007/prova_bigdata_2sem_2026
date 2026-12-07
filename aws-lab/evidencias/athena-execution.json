@@ -1,0 +1,41 @@
+{
+    "QueryExecution": {
+        "QueryExecutionId": "3edae3da-d190-4b33-ab80-72512ca4a0de",
+        "Query": "SELECT category, purchase_count, revenue FROM revenue_by_category ORDER BY revenue DESC",
+        "StatementType": "DML",
+        "ResultConfiguration": {
+            "OutputLocation": "s3://mercadofacil-bigdata-211125383288-20261207/athena-results/3edae3da-d190-4b33-ab80-72512ca4a0de.csv"
+        },
+        "ResultReuseConfiguration": {
+            "ResultReuseByAgeConfiguration": {
+                "Enabled": false
+            }
+        },
+        "QueryExecutionContext": {
+            "Database": "mercadofacil_db"
+        },
+        "Status": {
+            "State": "SUCCEEDED",
+            "SubmissionDateTime": "2026-12-07T13:25:08.289000-03:00",
+            "CompletionDateTime": "2026-12-07T13:25:09.011000-03:00"
+        },
+        "Statistics": {
+            "EngineExecutionTimeInMillis": 553,
+            "DataScannedInBytes": 174,
+            "TotalExecutionTimeInMillis": 722,
+            "QueryQueueTimeInMillis": 96,
+            "ServicePreProcessingTimeInMillis": 46,
+            "QueryPlanningTimeInMillis": 75,
+            "ServiceProcessingTimeInMillis": 27,
+            "ResultReuseInformation": {
+                "ReusedPreviousResult": false
+            }
+        },
+        "WorkGroup": "primary",
+        "EngineVersion": {
+            "SelectedEngineVersion": "AUTO",
+            "EffectiveEngineVersion": "Athena engine version 3"
+        },
+        "SubstatementType": "SELECT"
+    }
+}
